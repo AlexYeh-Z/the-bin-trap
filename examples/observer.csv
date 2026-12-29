@@ -1,0 +1,13 @@
+source,bin,contrast,pair,order,arm,load_g,peak_gf,end,lift,slip,film,gap,seconds
+demo,kitchen,speed,1,AB,A,,,stop,1,0,ok,none,
+demo,kitchen,speed,1,AB,B,,,done,0,0,ok,none,
+demo,kitchen,speed,2,BA,B,,,done,0,0,ok,none,
+demo,kitchen,speed,2,BA,A,,,stop,0,0,tear,none,
+demo,kitchen,speed,3,BA,B,,,,,,,,
+demo,kitchen,speed,3,BA,A,,,,,,,,
+demo,kitchen,speed,4,AB,A,,,,,,,,
+demo,kitchen,speed,4,AB,B,,,,,,,,
+demo,kitchen,speed,5,AB,A,,,,,,,,
+demo,kitchen,speed,5,AB,B,,,,,,,,
+demo,kitchen,speed,6,BA,B,,,,,,,,
+demo,kitchen,speed,6,BA,A,,,,,,,,

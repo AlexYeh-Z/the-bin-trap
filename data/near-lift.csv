@@ -1,0 +1,11 @@
+bin,arm,n,below,near,above
+round,direct,512,155,63,294
+round,action,512,330,64,118
+round,duct,512,255,74,183
+round,both,512,361,54,97
+round,blocked,512,151,49,312
+kitchen,direct,512,188,63,261
+kitchen,action,512,403,43,66
+kitchen,duct,512,343,53,116
+kitchen,both,512,411,43,58
+kitchen,blocked,512,173,63,276

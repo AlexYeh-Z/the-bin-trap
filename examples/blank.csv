@@ -1,0 +1,13 @@
+source,bin,contrast,pair,order,arm,load_g,peak_gf,end,lift,slip,film,gap,seconds
+field,round,edge,1,AB,A,,,,,,,,
+field,round,edge,1,AB,B,,,,,,,,
+field,round,edge,2,BA,B,,,,,,,,
+field,round,edge,2,BA,A,,,,,,,,
+field,round,edge,3,BA,B,,,,,,,,
+field,round,edge,3,BA,A,,,,,,,,
+field,round,edge,4,AB,A,,,,,,,,
+field,round,edge,4,AB,B,,,,,,,,
+field,round,edge,5,AB,A,,,,,,,,
+field,round,edge,5,AB,B,,,,,,,,
+field,round,edge,6,BA,B,,,,,,,,
+field,round,edge,6,BA,A,,,,,,,,

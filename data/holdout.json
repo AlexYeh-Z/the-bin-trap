@@ -1,0 +1,736 @@
+{
+  "round": {
+    "direct": {
+      "n": 512,
+      "peak": {
+        "mean": 12.232554,
+        "median": 11.481676,
+        "meanChange": 0,
+        "p10Change": 0,
+        "p90Change": 0,
+        "worse": 0,
+        "better": 0
+      },
+      "excess": {
+        "mean": 7.231196,
+        "median": 6.109879,
+        "meanChange": 0,
+        "p10Change": 0,
+        "p90Change": 0,
+        "worse": 0,
+        "better": 0
+      },
+      "line": {
+        "mean": 0.088746,
+        "median": 0.081007,
+        "meanChange": 0,
+        "p10Change": 0,
+        "p90Change": 0,
+        "worse": 0,
+        "better": 0
+      },
+      "moved": {
+        "mean": 0.632813,
+        "median": 1,
+        "meanChange": 0,
+        "p10Change": 0,
+        "p90Change": 0,
+        "worse": 0,
+        "better": 0
+      },
+      "work": {
+        "mean": 0.48002,
+        "median": 0.413309,
+        "meanChange": 0,
+        "p10Change": 0,
+        "p90Change": 0,
+        "worse": 0,
+        "better": 0
+      },
+      "reaction": {
+        "mean": 7.222125,
+        "median": 6.102583,
+        "meanChange": 0,
+        "p10Change": 0,
+        "p90Change": 0,
+        "worse": 0,
+        "better": 0
+      },
+      "pressurePeak": {
+        "mean": 207.26887,
+        "median": 164.876092,
+        "meanChange": 0,
+        "p10Change": 0,
+        "p90Change": 0,
+        "worse": 0,
+        "better": 0
+      },
+      "crossings": 324,
+      "seconds": 1.8,
+      "loss": 0.544271,
+      "easierButHigherLine": 0,
+      "noWorse": 512,
+      "neitherCrossed": 188,
+      "meanPeakChangeNeither": 0
+    },
+    "action": {
+      "n": 512,
+      "peak": {
+        "mean": 8.987756,
+        "median": 8.910772,
+        "meanChange": -3.244798,
+        "p10Change": -7.04186,
+        "p90Change": -0.01672,
+        "worse": 0,
+        "better": 512
+      },
+      "excess": {
+        "mean": 3.986399,
+        "median": 3.871494,
+        "meanChange": -3.244798,
+        "p10Change": -7.04186,
+        "p90Change": -0.01672,
+        "worse": 0,
+        "better": 512
+      },
+      "line": {
+        "mean": 0.06532,
+        "median": 0.060504,
+        "meanChange": -0.023426,
+        "p10Change": -0.049681,
+        "p90Change": -0.000127,
+        "worse": 0,
+        "better": 512
+      },
+      "moved": {
+        "mean": 0.279297,
+        "median": 0,
+        "meanChange": -0.353516,
+        "p10Change": -1,
+        "p90Change": 0,
+        "worse": 0,
+        "better": 181
+      },
+      "work": {
+        "mean": 0.253015,
+        "median": 0.240634,
+        "meanChange": -0.227005,
+        "p10Change": -0.439654,
+        "p90Change": -0.074049,
+        "worse": 0,
+        "better": 512
+      },
+      "reaction": {
+        "mean": 3.983942,
+        "median": 3.869755,
+        "meanChange": -3.238183,
+        "p10Change": -7.042067,
+        "p90Change": 0,
+        "worse": 0,
+        "better": 456
+      },
+      "pressurePeak": {
+        "mean": 65.929761,
+        "median": 49.152222,
+        "meanChange": -141.339109,
+        "p10Change": -259.05258,
+        "p90Change": -58.595993,
+        "worse": 0,
+        "better": 512
+      },
+      "crossings": 143,
+      "seconds": 3.6,
+      "loss": 0.380121,
+      "easierButHigherLine": 0,
+      "noWorse": 512,
+      "neitherCrossed": 188,
+      "meanPeakChangeNeither": -1.285889
+    },
+    "duct": {
+      "n": 512,
+      "peak": {
+        "mean": 9.866319,
+        "median": 9.744852,
+        "meanChange": -2.366234,
+        "p10Change": -5.842615,
+        "p90Change": 0.15194,
+        "worse": 68,
+        "better": 444
+      },
+      "excess": {
+        "mean": 4.864962,
+        "median": 4.660046,
+        "meanChange": -2.366234,
+        "p10Change": -5.842615,
+        "p90Change": 0.15194,
+        "worse": 68,
+        "better": 444
+      },
+      "line": {
+        "mean": 0.071728,
+        "median": 0.065754,
+        "meanChange": -0.017019,
+        "p10Change": -0.042176,
+        "p90Change": 0.001068,
+        "worse": 68,
+        "better": 444
+      },
+      "moved": {
+        "mean": 0.427734,
+        "median": 0,
+        "meanChange": -0.205078,
+        "p10Change": -1,
+        "p90Change": 0,
+        "worse": 6,
+        "better": 111
+      },
+      "work": {
+        "mean": 0.318436,
+        "median": 0.299387,
+        "meanChange": -0.161584,
+        "p10Change": -0.360228,
+        "p90Change": -0.024109,
+        "worse": 21,
+        "better": 491
+      },
+      "reaction": {
+        "mean": 4.852336,
+        "median": 4.635414,
+        "meanChange": -2.369789,
+        "p10Change": -5.847083,
+        "p90Change": 0.152546,
+        "worse": 69,
+        "better": 443
+      },
+      "pressurePeak": {
+        "mean": 98.347298,
+        "median": 81.177904,
+        "meanChange": -108.921572,
+        "p10Change": -223.852447,
+        "p90Change": -31.52721,
+        "worse": 0,
+        "better": 512
+      },
+      "crossings": 219,
+      "seconds": 1.8,
+      "loss": 0.444504,
+      "easierButHigherLine": 0,
+      "noWorse": 444,
+      "neitherCrossed": 182,
+      "meanPeakChangeNeither": -0.817768
+    },
+    "both": {
+      "n": 512,
+      "peak": {
+        "mean": 8.701962,
+        "median": 8.726673,
+        "meanChange": -3.530592,
+        "p10Change": -8.725437,
+        "p90Change": 0.139825,
+        "worse": 67,
+        "better": 445
+      },
+      "excess": {
+        "mean": 3.700604,
+        "median": 3.57733,
+        "meanChange": -3.530592,
+        "p10Change": -8.725437,
+        "p90Change": 0.139825,
+        "worse": 67,
+        "better": 445
+      },
+      "line": {
+        "mean": 0.063351,
+        "median": 0.058864,
+        "meanChange": -0.025395,
+        "p10Change": -0.060232,
+        "p90Change": 0.001034,
+        "worse": 67,
+        "better": 445
+      },
+      "moved": {
+        "mean": 0.228516,
+        "median": 0,
+        "meanChange": -0.404297,
+        "p10Change": -1,
+        "p90Change": 0,
+        "worse": 6,
+        "better": 213
+      },
+      "work": {
+        "mean": 0.208286,
+        "median": 0.206622,
+        "meanChange": -0.271734,
+        "p10Change": -0.558785,
+        "p90Change": -0.0713,
+        "worse": 1,
+        "better": 511
+      },
+      "reaction": {
+        "mean": 3.698232,
+        "median": 3.575507,
+        "meanChange": -3.523893,
+        "p10Change": -8.725487,
+        "p90Change": 0.152546,
+        "worse": 69,
+        "better": 443
+      },
+      "pressurePeak": {
+        "mean": 27.805914,
+        "median": 22.15254,
+        "meanChange": -179.462956,
+        "p10Change": -343.919713,
+        "p90Change": -68.272723,
+        "worse": 0,
+        "better": 512
+      },
+      "crossings": 117,
+      "seconds": 3.6,
+      "loss": 0.358721,
+      "easierButHigherLine": 0,
+      "noWorse": 445,
+      "neitherCrossed": 182,
+      "meanPeakChangeNeither": -1.144842
+    },
+    "blocked": {
+      "n": 512,
+      "peak": {
+        "mean": 12.436371,
+        "median": 11.668054,
+        "meanChange": 0.203818,
+        "p10Change": -0.106761,
+        "p90Change": 0.563218,
+        "worse": 384,
+        "better": 128
+      },
+      "excess": {
+        "mean": 7.435014,
+        "median": 6.412419,
+        "meanChange": 0.203818,
+        "p10Change": -0.106761,
+        "p90Change": 0.563218,
+        "worse": 384,
+        "better": 128
+      },
+      "line": {
+        "mean": 0.090258,
+        "median": 0.083044,
+        "meanChange": 0.001512,
+        "p10Change": -0.000749,
+        "p90Change": 0.004105,
+        "worse": 384,
+        "better": 128
+      },
+      "moved": {
+        "mean": 0.654297,
+        "median": 1,
+        "meanChange": 0.021484,
+        "p10Change": 0,
+        "p90Change": 0,
+        "worse": 14,
+        "better": 3
+      },
+      "work": {
+        "mean": 0.495932,
+        "median": 0.439015,
+        "meanChange": 0.015912,
+        "p10Change": -0.008712,
+        "p90Change": 0.046122,
+        "worse": 384,
+        "better": 128
+      },
+      "reaction": {
+        "mean": 7.425315,
+        "median": 6.388466,
+        "meanChange": 0.203191,
+        "p10Change": -0.105767,
+        "p90Change": 0.560115,
+        "worse": 384,
+        "better": 128
+      },
+      "pressurePeak": {
+        "mean": 207.26887,
+        "median": 164.876092,
+        "meanChange": 0,
+        "p10Change": 0,
+        "p90Change": 0,
+        "worse": 0,
+        "better": 0
+      },
+      "crossings": 335,
+      "seconds": 1.8,
+      "loss": 0.554415,
+      "easierButHigherLine": 0,
+      "noWorse": 128,
+      "neitherCrossed": 174,
+      "meanPeakChangeNeither": 0.144795
+    }
+  },
+  "kitchen": {
+    "direct": {
+      "n": 512,
+      "peak": {
+        "mean": 27.047824,
+        "median": 24.75028,
+        "meanChange": 0,
+        "p10Change": 0,
+        "p90Change": 0,
+        "worse": 0,
+        "better": 0
+      },
+      "excess": {
+        "mean": 17.094455,
+        "median": 14.577507,
+        "meanChange": 0,
+        "p10Change": 0,
+        "p90Change": 0,
+        "worse": 0,
+        "better": 0
+      },
+      "line": {
+        "mean": 0.138065,
+        "median": 0.124843,
+        "meanChange": 0,
+        "p10Change": 0,
+        "p90Change": 0,
+        "worse": 0,
+        "better": 0
+      },
+      "moved": {
+        "mean": 0.570313,
+        "median": 1,
+        "meanChange": 0,
+        "p10Change": 0,
+        "p90Change": 0,
+        "worse": 0,
+        "better": 0
+      },
+      "work": {
+        "mean": 1.757368,
+        "median": 1.530446,
+        "meanChange": 0,
+        "p10Change": 0,
+        "p90Change": 0,
+        "worse": 0,
+        "better": 0
+      },
+      "reaction": {
+        "mean": 17.085176,
+        "median": 14.571749,
+        "meanChange": 0,
+        "p10Change": 0,
+        "p90Change": 0,
+        "worse": 0,
+        "better": 0
+      },
+      "pressurePeak": {
+        "mean": 253.85346,
+        "median": 218.519416,
+        "meanChange": 0,
+        "p10Change": 0,
+        "p90Change": 0,
+        "worse": 0,
+        "better": 0
+      },
+      "crossings": 292,
+      "seconds": 2.8,
+      "loss": 0.523438,
+      "easierButHigherLine": 0,
+      "noWorse": 512,
+      "neitherCrossed": 220,
+      "meanPeakChangeNeither": 0
+    },
+    "action": {
+      "n": 512,
+      "peak": {
+        "mean": 18.783405,
+        "median": 18.771324,
+        "meanChange": -8.26442,
+        "p10Change": -16.866173,
+        "p90Change": -0.389435,
+        "worse": 0,
+        "better": 512
+      },
+      "excess": {
+        "mean": 8.830035,
+        "median": 8.483935,
+        "meanChange": -8.26442,
+        "p10Change": -16.866173,
+        "p90Change": -0.389435,
+        "worse": 0,
+        "better": 512
+      },
+      "line": {
+        "mean": 0.09837,
+        "median": 0.089615,
+        "meanChange": -0.039695,
+        "p10Change": -0.087041,
+        "p90Change": -0.001161,
+        "worse": 45,
+        "better": 467
+      },
+      "moved": {
+        "mean": 0.169922,
+        "median": 0,
+        "meanChange": -0.400391,
+        "p10Change": -1,
+        "p90Change": 0,
+        "worse": 0,
+        "better": 205
+      },
+      "work": {
+        "mean": 0.887708,
+        "median": 0.839495,
+        "meanChange": -0.869661,
+        "p10Change": -1.664888,
+        "p90Change": -0.251763,
+        "worse": 0,
+        "better": 512
+      },
+      "reaction": {
+        "mean": 8.828367,
+        "median": 8.4815,
+        "meanChange": -8.256809,
+        "p10Change": -16.858608,
+        "p90Change": -0.379088,
+        "worse": 0,
+        "better": 464
+      },
+      "pressurePeak": {
+        "mean": 80.672246,
+        "median": 65.643994,
+        "meanChange": -173.181215,
+        "p10Change": -318.263274,
+        "p90Change": -62.573552,
+        "worse": 0,
+        "better": 512
+      },
+      "crossings": 87,
+      "seconds": 5.107692,
+      "loss": 0.336896,
+      "easierButHigherLine": 45,
+      "noWorse": 467,
+      "neitherCrossed": 220,
+      "meanPeakChangeNeither": -3.445669
+    },
+    "duct": {
+      "n": 512,
+      "peak": {
+        "mean": 20.9405,
+        "median": 20.793227,
+        "meanChange": -6.107325,
+        "p10Change": -13.35026,
+        "p90Change": 0.37884,
+        "worse": 61,
+        "better": 451
+      },
+      "excess": {
+        "mean": 10.98713,
+        "median": 10.43285,
+        "meanChange": -6.107325,
+        "p10Change": -13.35026,
+        "p90Change": 0.37884,
+        "worse": 61,
+        "better": 451
+      },
+      "line": {
+        "mean": 0.106862,
+        "median": 0.100423,
+        "meanChange": -0.031203,
+        "p10Change": -0.071543,
+        "p90Change": 0.001882,
+        "worse": 61,
+        "better": 451
+      },
+      "moved": {
+        "mean": 0.271484,
+        "median": 0,
+        "meanChange": -0.298828,
+        "p10Change": -1,
+        "p90Change": 0,
+        "worse": 5,
+        "better": 158
+      },
+      "work": {
+        "mean": 1.130977,
+        "median": 1.076621,
+        "meanChange": -0.626391,
+        "p10Change": -1.266199,
+        "p90Change": -0.083593,
+        "worse": 23,
+        "better": 489
+      },
+      "reaction": {
+        "mean": 10.973355,
+        "median": 10.40766,
+        "meanChange": -6.111821,
+        "p10Change": -13.355316,
+        "p90Change": 0.38699,
+        "worse": 61,
+        "better": 451
+      },
+      "pressurePeak": {
+        "mean": 117.244557,
+        "median": 100.068052,
+        "meanChange": -136.608903,
+        "p10Change": -266.389514,
+        "p90Change": -39.179115,
+        "worse": 0,
+        "better": 512
+      },
+      "crossings": 139,
+      "seconds": 2.8,
+      "loss": 0.386053,
+      "easierButHigherLine": 0,
+      "noWorse": 451,
+      "neitherCrossed": 215,
+      "meanPeakChangeNeither": -2.108932
+    },
+    "both": {
+      "n": 512,
+      "peak": {
+        "mean": 18.311544,
+        "median": 18.23156,
+        "meanChange": -8.736281,
+        "p10Change": -19.829442,
+        "p90Change": 0.374681,
+        "worse": 61,
+        "better": 451
+      },
+      "excess": {
+        "mean": 8.358174,
+        "median": 7.84894,
+        "meanChange": -8.736281,
+        "p10Change": -19.829442,
+        "p90Change": 0.374681,
+        "worse": 61,
+        "better": 451
+      },
+      "line": {
+        "mean": 0.095923,
+        "median": 0.08869,
+        "meanChange": -0.042141,
+        "p10Change": -0.102221,
+        "p90Change": 0.006008,
+        "worse": 75,
+        "better": 437
+      },
+      "moved": {
+        "mean": 0.152344,
+        "median": 0,
+        "meanChange": -0.417969,
+        "p10Change": -1,
+        "p90Change": 0,
+        "worse": 5,
+        "better": 219
+      },
+      "work": {
+        "mean": 0.750327,
+        "median": 0.736064,
+        "meanChange": -1.007041,
+        "p10Change": -1.97782,
+        "p90Change": -0.244413,
+        "worse": 3,
+        "better": 509
+      },
+      "reaction": {
+        "mean": 8.354749,
+        "median": 7.84492,
+        "meanChange": -8.730426,
+        "p10Change": -19.82768,
+        "p90Change": 0.38699,
+        "worse": 61,
+        "better": 451
+      },
+      "pressurePeak": {
+        "mean": 38.647237,
+        "median": 33.008994,
+        "meanChange": -215.206224,
+        "p10Change": -392.50082,
+        "p90Change": -78.875909,
+        "worse": 0,
+        "better": 512
+      },
+      "crossings": 78,
+      "seconds": 5.107692,
+      "loss": 0.327128,
+      "easierButHigherLine": 26,
+      "noWorse": 425,
+      "neitherCrossed": 215,
+      "meanPeakChangeNeither": -3.103662
+    },
+    "blocked": {
+      "n": 512,
+      "peak": {
+        "mean": 27.564866,
+        "median": 25.564534,
+        "meanChange": 0.517041,
+        "p10Change": -0.242358,
+        "p90Change": 1.463997,
+        "worse": 384,
+        "better": 128
+      },
+      "excess": {
+        "mean": 17.611496,
+        "median": 15.176643,
+        "meanChange": 0.517041,
+        "p10Change": -0.242358,
+        "p90Change": 1.463997,
+        "worse": 384,
+        "better": 128
+      },
+      "line": {
+        "mean": 0.140718,
+        "median": 0.126798,
+        "meanChange": 0.002654,
+        "p10Change": -0.001243,
+        "p90Change": 0.007703,
+        "worse": 384,
+        "better": 128
+      },
+      "moved": {
+        "mean": 0.599609,
+        "median": 1,
+        "meanChange": 0.029297,
+        "p10Change": 0,
+        "p90Change": 0,
+        "worse": 16,
+        "better": 1
+      },
+      "work": {
+        "mean": 1.818811,
+        "median": 1.58029,
+        "meanChange": 0.061443,
+        "p10Change": -0.031463,
+        "p90Change": 0.176404,
+        "worse": 384,
+        "better": 128
+      },
+      "reaction": {
+        "mean": 17.601396,
+        "median": 15.1659,
+        "meanChange": 0.51622,
+        "p10Change": -0.241999,
+        "p90Change": 1.463124,
+        "worse": 384,
+        "better": 128
+      },
+      "pressurePeak": {
+        "mean": 253.85346,
+        "median": 218.519416,
+        "meanChange": 0,
+        "p10Change": 0,
+        "p90Change": 0,
+        "worse": 0,
+        "better": 0
+      },
+      "crossings": 307,
+      "seconds": 2.8,
+      "loss": 0.536604,
+      "easierButHigherLine": 0,
+      "noWorse": 128,
+      "neitherCrossed": 204,
+      "meanPeakChangeNeither": 0.466789
+    }
+  }
+}

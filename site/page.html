@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>The Bin Trap · Liner lab</title>
+<style>@@CSS@@</style>
+</head>
+<body id="top">
+<header>
+<a class="brand" href="#top" aria-label="The Bin Trap">
+<svg width="52" height="46" viewBox="0 0 52 46" aria-hidden="true" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.25">
+<path d="M6 15h40l-4 27H10Z" fill="#cfe7ec"/>
+<path d="M12 15C14 10 21 10 21 5h10c0 6 9 6 9 12l-2 14q0 3-4 3H18q-4 0-4-3Z" fill="#9bcabb"/>
+<path d="M18 5h16M4 15h7m31 0h6M21 12l-3 4m11-4 3 5"/>
+</svg></a>
+<nav><a href="#lab">[[Lab|模拟]]</a><a href="#results">[[Findings|结果]]</a><a href="#home">[[Field test|实测]]</a>
+<button id="language" lang="zh-Hans">中文</button></nav>
+</header>
+<main>
+<h1>[[The Bin Trap|垃圾桶陷阱]]</h1>
+<p class="lead">[[You lift the bag. The bin comes too. Can you leave it on the floor without pulling harder on the film?|想提走垃圾袋，桶却跟着起来了。能让桶留在地上，又不让袋子更吃力吗？]]</p>
+<noscript>Enable JavaScript to run this local model. 请启用 JavaScript。</noscript>
+<div class="lab" id="lab">
+<section class="figure" aria-label="Model comparison">
+<div class="row toolbar">
+<div class="choices" id="sizes" role="group" aria-label="Bin shape">
+<button data-bin="round" aria-pressed="false">[[Round|小圆桶]]</button><button data-bin="kitchen" aria-pressed="true">[[Kitchen|长方桶]]</button></div>
+<div class="clockset"><output id="clock" aria-live="off">070 mm</output><button id="play" class="play"><svg width="13" height="16" viewBox="0 0 13 16" fill="currentColor" aria-hidden="true"><path id="playIcon" d="M1 1L12 8 1 15Z"/></svg><span id="playWord">Play</span></button></div>
+</div>
+<div class="twins">
+<div><div class="traceName"><i class="sample"></i>[[Direct pull|直接提]]</div></div>
+<div><div class="traceName"><i class="sample change"></i><span id="trialName"></span></div></div>
+</div>
+<div class="sections"><canvas id="cut" width="1152" height="408" role="img" aria-describedby="dynamic"></canvas></div>
+<div class="twins now">
+<div><b id="pullA"></b><span>[[N pull|牛拉力]]</span><p id="baseA"></p></div>
+<div><b id="pullB"></b><span>[[N pull|牛拉力]]</span><p id="baseB"></p></div>
+</div>
+<div class="row chartTitle">
+<select id="metric" aria-label="Plot variable">
+<option value="R">[[Force on bin (N)|桶受力（牛）]]</option>
+<option value="force">[[Hand pull (N)|手上拉力（牛）]]</option>
+<option value="line">[[Film load (N/mm)|袋膜线载荷（牛/毫米）]]</option>
+</select><span id="airNote"></span></div>
+<canvas id="plot" width="1100" height="225" role="img" aria-describedby="dynamic"></canvas>
+<input id="slider" type="range" min="0" max="140" value="70" step="1" aria-label="Liner travel in millimetres">
+<div class="row jumps" role="group" aria-label="Jump to a position">
+<button data-at="start">[[Start|起点]]</button><button data-at="peak">[[Direct peak|直提峰值]]</button>
+<button data-at="lift">[[Direct lift|直提带桶]]</button><button data-at="end">[[End|终点]]</button>
+</div>
+<p class="legend">[[Fixed-bin simulation. The arrows beside the bins show upward force. A real trial stops as soon as the bin moves.|固定桶身模拟。桶旁箭头表示向上作用力。实测时只要桶动了就停止。]]</p>
+<p class="screenonly" id="dynamic"></p>
+</section>
+<section class="controls" aria-label="Change the trial">
+<div class="row"><h2>[[What changes?|改变什么？]]</h2><button id="reset" class="link">[[Reset|重置]]</button></div>
+<div class="choices" id="changes" role="group" aria-label="Trial">
+<button data-arm="action" aria-pressed="true">[[Technique|提法]]</button>
+<button data-arm="duct" aria-pressed="false">[[Channels|通气道]]</button>
+<button data-arm="both" aria-pressed="false">[[Both|两者]]</button></div>
+<div class="adjust" id="actionInfo">
+<label for="method">[[Grip|握法]]<select id="method"><option value="straight">[[Broad grip|拢宽]]</option>
+<option value="regather">[[Air, then gather|进气后拢宽]]</option>
+<option value="pinch">[[Pinch one side|单侧捏提]]</option></select></label>
+<label for="speed">[[Peak speed|峰值速度]]<output id="speedOut" for="speed"></output></label>
+<input type="range" id="speed" min="40" max="120" step="5" value="65">
+<p id="actionNote"></p>
+</div>
+<div class="adjust" id="designInfo" hidden>
+<label for="open">[[Channel capacity|通气道通流能力]]<output id="openOut" for="open"></output></label>
+<input type="range" id="open" min="0" max="100" step="1" value="60">
+<label class="check"><input id="blocked" type="checkbox">[[Seal the same channel|封住同一气道]]</label>
+<p id="ductNote"></p></div>
+<table class="scores">
+<caption>[[Whole starting stroke · model|起提全段 · 模型]]</caption>
+<thead><tr><th scope="col">[[Outcome|指标]]</th><th scope="col">[[Direct|直接提]]</th><th scope="col">[[Trial|对照]]</th></tr></thead>
+<tbody id="metrics"></tbody></table>
+<p id="finding" class="finding" aria-live="polite"></p>
+<button id="exception" class="outline">[[Replay a counterexample|重放反例]]</button>
+</section>
+</div>
+<section class="explore">
+<div class="row"><div><h2>[[Try another liner|换一组条件]]</h2>
+<p id="caseNote"></p></div>
+<div class="row example"><label for="case">[[Case|算例]]</label>
+<select id="case"></select>
+<button id="restore" class="link">[[Restore case|还原算例]]</button></div></div>
+<details id="advanced"><summary>[[Change the bin, contact or air path|调整桶重、接触和气路]]</summary>
+<p>[[These are assumed inputs. A visible gap at the rim can still close halfway down the wall. A smaller grip fraction concentrates the same pull in less film.|这些是设定值。桶口看得见缝，桶壁中段仍可能闭合。受力宽度占比越小，同一拉力越集中。]]</p>
+<div class="sliders" id="sliders"></div>
+</details>
+<div class="meta"><span id="params"></span><button class="link" id="save">[[Save both traces|保存两条曲线]]</button></div>
+</section>
+<section class="report" id="results">
+<article class="article"><h2>[[What holds the bag?|什么在拖住袋子？]]</h2>
+<p>[[At the first tug, the liner may cling to the wall or catch at the rim. Free the entire cuff. If the bag starts moving and then resists, air may be struggling to fill the space beneath it.|刚起提就很费劲，可能是袋膜贴壁或袋口被挂住。先把整圈翻边松开。如果提了一小段才费劲，可能是袋底补气跟不上。]]</p>
+<p>[[With a light, clean load, pull a slack fold inward at the top. Gather the film broadly and lift slowly. Keep hands out of the gap. Stop at resistance, movement or damage.|只用轻而干净的载荷，在桶口把一侧松弛袋膜轻轻拢向内，再拢宽慢提。不要把手伸进夹缝。遇阻、桶动或袋子受损就停。]]</p>
+<p>[[Film load is the hand force divided by the width sharing it. A narrower grip can cost more per millimetre even when your hand feels less force. Only inspection can tell us about actual damage.|袋膜线载荷是手上拉力除以共同承力的宽度。握得窄时，手上省力，每毫米袋膜却可能更吃力。是否真有损伤要靠检查。]]</p>
+<a href="https://github.com/AlexYeh-Z/the-bin-trap/blob/v1.0.0/docs/METHODS.md" target="_blank" rel="noreferrer">[[Read the model and its limits|查看模型和局限]]</a>
+</article>
+<div class="evidence"><div class="row"><h3 id="summaryTitle"></h3>
+<select id="distribution" aria-label="Scenario set"><option value="holdout">[[Holdout|留出集]]</option><option value="stress">[[Adverse cases|不利条件]]</option></select></div>
+<table id="means"><caption id="summaryNote"></caption><thead><tr>
+<th scope="col">[[Setup|方案]]</th><th scope="col">[[Pull|拉力]]<br>N</th><th scope="col">[[Lift|带桶]]<br>[[cases|组]]</th><th scope="col">[[Film|袋膜]]<br>N/mm</th>
+</tr></thead><tbody id="averages"></tbody></table>
+<p id="mixture"></p><p>[[Compare the open and sealed profiles to isolate airflow. Compare either with a smooth wall to include the change in contact. The numbers describe synthetic inputs only.|同一外形开通和封堵的差别可分离通气影响。与平滑桶壁对比还包含接触变化。数据只代表模拟条件。]]</p>
+</div>
+</section>
+<section id="home" class="field">
+<div class="article"><h2>[[Try a pair at home|在家做一组对照]]</h2>
+<p>[[Use new liners from one roll and a soft, dry load such as folded cloth. Never use waste. Test on a clear floor with a free bin. Watch the base from a distance.|同一卷新袋，装少量干燥软布，不使用垃圾。把桶自由放在平整空地上，隔开一定距离观察桶底。]]</p>
+<p>[[On both pulls, release the full rim. For A, gather broadly. For B, change one step. Try a slower start or open a slack edge and gather again. Keep the rest alike. Do not force a stuck bag or test for rupture.|两次都先松开整圈袋口。A 拢宽慢提，B 只改一步，试着更慢起提，或先松开一侧再拢宽。其他尽量相同。不要强行拉扯或试到破袋。]]</p>
+<p>[[Inspect each fresh liner before and after. Stop and record any bin movement, slip or damage. Keep stopped attempts in the counts and omit their readings from paired peak estimates.|每次使用新袋，前后检查。桶动、滑脱或受损就停并记录。中止保留计数，读数不参加配对峰值估算。]]</p>
+<a href="https://github.com/AlexYeh-Z/the-bin-trap/blob/v1.0.0/docs/PROTOCOL.md" target="_blank" rel="noreferrer">[[Field instructions and CSV codes|实测步骤与代码]]</a>
+</div>
+<div class="evidence">
+<h3>[[Check a pair log|检查配对记录]]</h3>
+<p>[[The blank file uses the bin selected above. Record only what you can observe. Scale readings are optional. Files stay in this tab.|空表沿用上方桶型。只记录看得到的现象，秤读数选填。文件只在本页面内处理。]]</p>
+<label for="contrast">[[B changes|B 改变]]<select id="contrast"><option value="edge">[[Edge release|一侧进气]]</option><option value="speed">[[Speed|提速变化]]</option><option value="combo">[[Both steps|两步一起]]</option><option value="channel">[[Wall · lab|桶壁 · 实验室]]</option><option value="sham">[[Seal · lab|封堵 · 实验室]]</option></select></label>
+<div class="links"><button id="blank" class="link"></button><button class="link" id="example">[[Load example|查看示例]]</button></div>
+<label class="bound" for="bound">[[Per-reading error bound (gf)|单次读数误差界限（克力）]]<input type="number" id="bound" value="10" min="0" max="10000" step="any"></label>
+<label for="file">[[Open a local CSV|打开本地 CSV]]</label>
+<input type="file" id="file" accept=".csv,text/csv">
+<div id="log" class="reportout" role="status" aria-live="polite"></div>
+</div>
+</section>
+</main>
+<footer><span>[[The Bin Trap · 1.0.0 · Offline research reader|垃圾桶陷阱 · 1.0.0 · 离线研究页]]</span>
+<a href="https://github.com/AlexYeh-Z/the-bin-trap" target="_blank" rel="noreferrer">GitHub</a>
+<a href="https://github.com/AlexYeh-Z/the-bin-trap/releases/download/v1.0.0/the-bin-trap.pdf" target="_blank" rel="noreferrer">[[Print guide|打印手册]]</a>
+<a href="#top">[[Back to top|回到开头]]</a></footer>
+<script>@@JS@@</script>
+</body></html>

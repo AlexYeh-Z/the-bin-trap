@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the version, input set, bin, case ID and arm used."
+title: "The Bin Trap — Pull effort, bin lift and force per width during liner removal"
+authors:
+  - name: "The Bin Trap contributors"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/AlexYeh-Z/the-bin-trap"
+url: "https://github.com/AlexYeh-Z/the-bin-trap/releases/tag/v1.0.0"
+keywords:
+  - household physics
+  - bin liner
+  - air flow
+  - friction
+  - reproducible research

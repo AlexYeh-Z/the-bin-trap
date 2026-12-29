@@ -1,0 +1,13 @@
+source,bin,contrast,pair,order,arm,load_g,peak_gf,end,lift,slip,film,gap,seconds
+demo,round,edge,1,AB,A,420,790,done,0,0,ok,none,3.6
+demo,round,edge,1,AB,B,422,677,done,0,0,ok,held,4.2
+demo,round,edge,2,BA,B,420,630,done,0,0,ok,held,4.1
+demo,round,edge,2,BA,A,420,755,stop,1,0,ok,none,1.4
+demo,round,edge,3,BA,B,425,740,done,0,0,mark,closed,4.2
+demo,round,edge,3,BA,A,420,754,done,0,0,ok,none,3.7
+demo,round,edge,4,AB,A,420,705,done,0,0,ok,none,3.7
+demo,round,edge,4,AB,B,423,665,stop,0,1,unknown,closed,1.6
+demo,round,edge,5,AB,A,420,772,done,0,0,ok,none,3.6
+demo,round,edge,5,AB,B,418,655,done,0,0,ok,held,4.3
+demo,round,edge,6,BA,B,420,764,done,0,0,ok,closed,4.2
+demo,round,edge,6,BA,A,420,701,done,0,0,ok,none,3.6

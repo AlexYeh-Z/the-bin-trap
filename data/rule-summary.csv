@@ -1,0 +1,11 @@
+bin,arm,n,breakout,falsePositive,falseNegative,criticalMedian
+round,direct,512,90,0,0,87.281938786
+round,action,512,90,0,0,87.281938786
+round,duct,512,110,0,3,129.096586317
+round,both,512,110,0,0,129.096586317
+round,blocked,512,110,1,2,84.957333427
+kitchen,direct,512,57,0,0,92.266778796
+kitchen,action,512,57,0,0,119.509402973
+kitchen,duct,512,76,0,0,141.270742638
+kitchen,both,512,76,0,0,162.910899849
+kitchen,blocked,512,76,0,0,91.133864116
